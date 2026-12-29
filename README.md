@@ -1,4 +1,4 @@
-<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22Nmussa23%22%2C%22name%22%3A%22Nicole%20Mussa%22%2C%22email%22%3A%22nicolemussa70%40gmail.com%22%2C%22linkedin%22%3A%22%22%2C%22resume%22%3A%22https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1py9-4bBze53FvLMonMx-nfKZSldps6UjR8wTYwGODDM%2Fedit%3Ftab%3Dt.0%22%2C%22bio%22%3A%22%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%5D%2C%22headlines%22%3A%5B%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22Nmussa23%22%2C%22name%22%3A%22Nicole%20Mussa%22%2C%22email%22%3A%22nicolemussa70%40gmail.com%22%2C%22linkedin%22%3A%22%22%2C%22resume%22%3A%22https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1py9-4bBze53FvLMonMx-nfKZSldps6UjR8wTYwGODDM%2Fedit%3Ftab%3Dt.0%22%2C%22bio%22%3A%22%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%5D%2C%22headlines%22%3A%5B%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%7B%22name%22%3A%22foundational%20Skills%20for%20IT%20Professional%22%2C%22issuer%22%3A%22MyComputerCareer%22%2C%22link%22%3A%22https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1uj5NA3ss81y5XUlo6zwCX6Sjum4_qROw%2Fview%3Fusp%3Dsharing%22%2C%22badge%22%3A%22%22%7D%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
 <div align="center">
 
@@ -25,6 +25,14 @@
 ## Skills Learned
 
 *Select skills in the builder to display them here.*
+
+---
+
+## 🏆 Certifications & Digital Badges
+
+| Certification | Issuer | Verify | Badge |
+|---|---|---|---|
+| foundational Skills for IT Professional | MyComputerCareer | [Verify](https://drive.google.com/file/d/1uj5NA3ss81y5XUlo6zwCX6Sjum4_qROw/view?usp=sharing) | — |
 
 ---
 
